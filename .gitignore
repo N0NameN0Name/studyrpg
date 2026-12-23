@@ -9,3 +9,6 @@ api-key.enc
 provider.json
 progress.json
 library.json
+
+uploads/
+*.webp
